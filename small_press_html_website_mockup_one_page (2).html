@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ink After Midnight Press</title>
+  <meta name="description" content="A misanthropic micro-press publishing brutal, lucid, and unrepentant voices." />
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --paper: #f1f0eb;
+      --ink: #1a1a1a;
+      --muted: #706d68;
+      --red: #b3262d;
+      --border: #d1ccc4;
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", Garamond, Georgia, serif;
+      line-height: 1.6;
+      text-rendering: optimizeLegibility;
+    }
+    header {
+      background: var(--paper);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .container { width: min(900px, 92%); margin: 0 auto; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+    .brand { font-variant-caps: small-caps; letter-spacing: 1px; font-weight: bold; }
+    nav ul { display: flex; gap: 16px; list-style: none; padding: 0; margin: 0; font-family: Inter, sans-serif; font-size: 14px; }
+    nav a { color: var(--ink); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+
+    h1,h2,h3 { font-family: "Playfair Display", Georgia, serif; font-weight: 500; letter-spacing: 0.2px; }
+    h1 { font-size: clamp(32px, 5vw, 56px); }
+    h2 { font-size: clamp(22px, 3vw, 32px); margin-top: 0; }
+
+    .hero { padding: 80px 0 40px; text-align: left; }
+    .hero p { color: var(--muted); max-width: 55ch; }
+
+    .btn { border: 1px solid var(--ink); background: transparent; color: var(--ink); border-radius: 0; padding: 8px 14px; font-family: Inter, sans-serif; text-transform: uppercase; font-size: 13px; letter-spacing: 0.4px; cursor: pointer; }
+    .btn.red { background: var(--red); color: #fff; border-color: var(--red); }
+
+    .section { border-top: 1px solid var(--border); padding: 50px 0; }
+    .panel { background: #fff; border: 1px solid var(--border); padding: 20px; border-radius: 2px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .card { background: #fff; border: 1px solid var(--border); padding: 18px; }
+
+    footer { border-top: 1px solid var(--border); padding: 30px 0; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Ink After Midnight Press</div>
+      <nav>
+        <ul>
+          <li><a href="#manifesto">Manifesto</a></li>
+          <li><a href="#titles">Titles</a></li>
+          <li><a href="#submissions">Submissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Books for the Unrepentant</h1>
+      <p>We publish misanthropic, brutally honest, and beautifully damaged writing. Voices that refuse consolation. Essays, fragments, and confessions printed in limited, hand-numbered runs.</p>
+      <button class="btn red">Read Manifesto</button>
+    </section>
+
+    <section id="manifesto" class="section">
+      <h2>Manifesto</h2>
+      <div class="panel">
+        <p><strong>Ink After Midnight Press</strong> was founded for writers who would rather be truthful than admired. We print what the mainstream cannot stomach: work that smells of cigarettes, cheap whiskey, and revelation.</p>
+        <p>Our influences: Bukowski, Cioran, Pessoa, Ligotti, Camus, Fante. Our motto: clarity over comfort.</p>
+        <ul>
+          <li>No moral lessons. No performance of hope.</li>
+          <li>Form matters less than voice. Style is the only honesty left.</li>
+          <li>Every book is an artifact — small, tactile, and finite.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="titles" class="section">
+      <h2>Recent Titles</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Wouldn’t Care If the World Burned</h3>
+          <p>100-page requiem for humanity delivered in a voice equal parts philosopher, drunk, and undertaker. Coldly lyrical, darkly amused.</p>
+        </div>
+        <div class="card">
+          <h3>Letters to a Young Degenerate</h3>
+          <p>Modeled on Rilke, rewritten in a Bukowski bar. Letters on rejection, solitude, and staying ugly for the sake of truth.</p>
+        </div>
+        <div class="card">
+          <h3>The Gospel of Indifference</h3>
+          <p>An anthology of voices too lucid to lie. Fragments, aphorisms, and essays for the age of exhaustion.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="submissions" class="section">
+      <h2>Submissions</h2>
+      <div class="panel">
+        <p>We publish short works (24–64 pages) — essays, aphorisms, fragments, and prose poetry. We’re open twice a year and respond to every submission.</p>
+        <p><strong>Payment:</strong> 50/50 profit split after print costs. 10 contributor copies per title. Optional $50–$150 honorarium. Authors retain full rights.</p>
+        <p><strong>What we want:</strong> authenticity over posture, despair with rhythm, humor in decay. If your sentences bleed, we’ll bind them.</p>
+        <button class="btn">Submit Work</button>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>For rights, collaboration, or submissions: <a href="mailto:hello@inkaftermidnight.press">hello@inkaftermidnight.press</a></p>
+      <p>Follow dispatches from the gutter via Substack: <a href="#">inkaftermidnight.substack.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Ink After Midnight Press · Brisbane, Australia · Books for the Unrepentant
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
